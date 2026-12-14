@@ -55,6 +55,11 @@
         ];
       })
     racket
+
+    emacs
+    just
+
+    tree-sitter-grammars
   ];
 
   programs.java.enable = true;

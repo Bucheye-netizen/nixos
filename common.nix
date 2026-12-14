@@ -32,6 +32,8 @@
   };
 
   fonts.packages = with pkgs; [
+    libertinus
+    times-newer-roman
     source-serif-pro
     noto-fonts
     stix-two

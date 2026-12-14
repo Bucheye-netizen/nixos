@@ -18,7 +18,6 @@
     gnome-disk-utility
     kdePackages.dolphin
     nautilus
-    qbittorrent
     gnome-font-viewer
     thunderbird
     vesktop
@@ -48,13 +47,12 @@
     goimapnotify
     veloren
     feishin
-    claws-mail
     lagrange
+    qbittorrent
   ];
 
   services.mullvad-vpn.enable = true;
   services.gnome.gnome-keyring.enable = true;
-  services.qbittorrent.enable = true;
   services.fwupd.enable = true;
 
   systemd = {

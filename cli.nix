@@ -57,10 +57,15 @@
       nh
       rbw
 
-      aerc # email client
+      # email client stuff
+      aerc
       libsecret
       oama
       harper # lsp spell check for markdown
+      (python3.withPackages (ps:
+        with ps; [
+          premailer
+        ]))
 
       neovim
       luajitPackages.tree-sitter-cli
@@ -76,9 +81,9 @@
       claude-code
       bitwarden-cli
       keyutils
-      alot
       msmtp
-      gladtex
+      poppler-utils
+      file
     ];
   };
 
