@@ -23,6 +23,7 @@
       ps:
         with ps; [
           enumitem
+          tikz-cd
         ]
     ))
     gdb
@@ -59,8 +60,12 @@
     emacs
     just
 
-    tree-sitter-grammars
+    guile
   ];
 
   programs.java.enable = true;
+  services.emacs = {
+    enable = true;
+    package = pkgs.emacs;
+  };
 }

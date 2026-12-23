@@ -13,7 +13,7 @@
   networking.networkmanager.wifi.powersave = false;
 
   # DC: America/New_York, RACINE: America/Chicago, ET: Africa/Addis_Ababa
-  time.timeZone = "America/New_York";
+  time.timeZone = "Africa/Addis_Ababa";
   i18n.defaultLocale = "en_US.UTF-8";
 
   hardware.bluetooth.enable = true;
@@ -29,6 +29,10 @@
       fcitx5-gtk
     ];
     fcitx5.waylandFrontend = true;
+    fcitx5.settings.globalOptions.Behaviour = {
+      OverrideXkbOption = true;
+      CustomXkbOption = "caps:escape";
+    };
   };
 
   fonts.packages = with pkgs; [
@@ -40,7 +44,6 @@
     lmodern
     nerd-fonts.jetbrains-mono
     nerd-fonts.iosevka-term
-    times-newer-roman
     roboto
     alegreya
     courier-prime
@@ -83,7 +86,6 @@
       "kvm"
       "adbusers"
       "fuse"
-      "disks"
     ];
   };
 

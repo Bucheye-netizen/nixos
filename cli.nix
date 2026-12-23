@@ -84,6 +84,8 @@
       msmtp
       poppler-utils
       file
+
+      ytfzf
     ];
   };
 
